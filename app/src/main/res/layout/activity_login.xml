@@ -50,6 +50,8 @@
         android:layout_marginStart="25dp"
         android:hint="Usuario"
         android:layout_marginEnd="25dp"
+        app:errorEnabled="true"
+        app:errorTextColor="@color/error_color"
         app:boxStrokeColor="@color/green_color"
         app:layout_constraintTop_toBottomOf="@+id/container_header"
         >
@@ -58,7 +60,7 @@
             android:id="@+id/txt_loginUsername"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:inputType="textPassword"
+            android:inputType="text"
 
             />
     </com.google.android.material.textfield.TextInputLayout>
@@ -117,6 +119,20 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/container_loginPassword" />
 
-
+    <TextView
+        android:id="@+id/btn_go_to_register"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:text="@string/txt_get_account"
+        android:textColor="@color/green_color"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_forget_password" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -7,4 +7,16 @@
     <string name="txt_get_account">Solicitar Cuenta</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="txt_register_title">Crear cuenta</string>
+    <string name="txt_register_subtitle">Regístrate para continuar</string>
+    <string name="txt_confirm_password_hint">Confirmar Password</string>
+    <string name="txt_register_button">Registrarse</string>
+    <string name="txt_already_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="err_username_required">Ingresa un usuario</string>
+    <string name="err_username_taken">Ya existe una cuenta, inicia sesión</string>
+    <string name="err_password_length">La contraseña es de 8 dígitos</string>
+    <string name="err_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="err_invalid_credentials">Usuario o contraseña incorrectos</string>
+    <string name="err_no_account">No hay una cuenta registrada, regístrate primero</string>
 </resources>

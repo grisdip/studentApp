@@ -16,4 +16,13 @@ class Shared (context: Context){
     var username: String
         get() = sharedPreferences.getString(userNameKey, "").toString()
         set(value) = sharedPreferences.edit().putString(userNameKey, value).apply()
+
+    // True once a user has completed registration (a username was saved).
+    val hasAccount: Boolean
+        get() = username.isNotBlank()
+
+    fun saveAccount(username: String, hashedPassword: String) {
+        this.username = username
+        this.password = hashedPassword
+    }
 }
